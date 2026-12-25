@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="am">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hewzo is a platform for discovering free Amharic book summaries.">
+    <meta name="author" content="Hewzo">
+    <title>መጽሃፍት - Hewzo</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+
+<body>
+
+    <header>
+        <a class="brand" href="index.html">
+            <h1>ሄውዞ</h1>
+            <span>Hewzo</span>
+        </a>
+        <button class="nav-toggle" aria-label="ማውጫ ክፈት">☰</button>
+        <nav>
+            <a href="index.html">ቤት</a>
+            <a href="books.html" class="active">መጽሃፍት</a>
+            <a href="about.html">ስለ እኛ</a>
+        </nav>
+    </header>
+
+    <div class="tibeb tibeb--thick"></div>
+
+    <main>
+
+        <section class="card">
+            <div class="books-toolbar">
+                <h2>መጽሃፍት</h2>
+                <span class="book-count-wrap">እየታዩ ያሉ፦ <span class="book-count" id="book-count">15</span></span>
+            </div>
+
+            <div class="search-row" style="margin-bottom: 30px;">
+                <input
+                    type="text"
+                    id="book-search-input"
+                    placeholder="በርዕስ ወይም በደራሲ ይፈልጉ..."
+                    aria-label="መጽሃፍትን ይፈልጉ"
+                >
+                <button type="button" class="btn btn-outline" data-lucky-trigger>🍀 እድለኛ ምረጥልኝ</button>
+            </div>
+
+            <div class="book-container">
+
+                <!-- Book 1 -->
+                <div class="book-card reveal" data-search="ሰመመን sememen ሲሳይ ንጉሱ">
+                    <div class="book-cover"><img src="Images/sememen.png" alt="የሰመመን መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>ሰመመን</h3>
+                        <p class="byline">ጸሃፊ: ሲሳይ ንጉሱ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ሰመመን በታዋቂው ኢትዮጵያዊ ደራሲ ሲሳይ ንጉሱ የተጻፈ የፍቅር ልብወለድ ነው።
+                                መጽሐፉ ታሪኩን በ1970ዎቹ በአዲስ አበባ ዩኒቨርሲቲ ያስቀምጣል።
+                                ታሪኩም ትምህርቱን ሊያጠናቅቅ የተቃረበ የፍልስፍና ተማሪ በአዲስ ገቢ ተማሪ በሆነችው ትዕግስት ላይ በጥልቅ መውደቁን ይተርካል።
+                                ይሁን እንጂ ፍቅሩ የአይን ፍቅር ነው፤ እሷን ለማነጋገር እንኳን ይፈራል፣ ፍቅሩን ለመናገር ደግሞ እጅግ ይቸገራል።
+                                ይህም ያልተመለሰ ፍቅሩንና በመካከላቸው ቃል ሳይወጣ የቀረውን ጥልቅ ስሜታዊ ትስስር ለመሸከም ይታገላል።
+                                መጽሐፉ በአጠቃላይ ስለፍቅር ኃይል፣ በተለይም ስለተደበቀ እና ሳይነገር ስለሚቀር ፍቅር ያወራል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 2 -->
+                <div class="book-card reveal" data-search="ፍቅር እስከ መቃብር ሐዲስ ዓለማየሁ">
+                    <div class="book-cover"><img src="Images/Fiker eske Mekabir.png" alt="የፍቅር እስከ መቃብር መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>ፍቅር እስከ መቃብር</h3>
+                        <p class="byline">ጸሃፊ: ሐዲስ ዓለማየሁ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ፍቅር እስከ መቃብር በታዋቂው ኢትዮጵያዊ ደራሲ ሐዲስ ዓለማየሁ የተጻፈ ታዋቂ የአማርኛ ልብወለድ ነው።
+                                ታሪኩ በበዛብህ እና ሰብለወንጌል መካከል በተፈጠረ ጥልቅ ፍቅር ዙሪያ ያጠነጥናል። በዛብህ ሰብለወንጌልን በእውነተኛ ፍቅር ይወዳታል፤
+                                ሆኖም የማኅበራዊ ደረጃ፣ የቤተሰብ ተጽዕኖ እና የማኅበረሰብ እሴቶች በሁለቱ ፍቅር ላይ ከባድ ተጽእኖ ይሆናሉ። መጽሐፉ በፍቅር እና በሰዎች የሕይወት ምርጫዎች መካከል ያለውን ትግል ያሳያል።
+                                በዛብህና ሰብለወንጌል የሚጋሩት ፍቅር እንደ ማኅበራዊ ሁኔታዎቻቸው እና እንደ ሌሎች ሰዎች ፍላጎት ሊቀረጽ የማይገባው ጥልቅ ስሜት መሆኑን ያሳያል።
+                                የታሪኩ ዋና መልዕክትም እውነተኛ ፍቅር ከችግር፣ ከመለያየት እና ከሕይወት ፈተናዎች ጋር ቢጋፈጥም እስከ መጨረሻ ሊጸና እንደሚችል ማሳየት ነው።
+                                በአጠቃላይ ፍቅር እስከ መቃብር ስለ ፍቅር ብቻ ሳይሆን ስለ ማኅበራዊ እንቅፋቶች፣ ታማኝነት፣ መስዋዕትነት እና የሰው ልጅ የራሱን ሕይወት ለመምረጥ የሚያደርገው ትግል የሚያትት ዘመን አይሽሬ ልብወለድ ነው።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 3 -->
+                <div class="book-card reveal" data-search="ሌላ ሰው ምህረት ደበበ">
+                    <div class="book-cover"><img src="Images/Lelasew.png" alt="የሌላ ሰው መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>ሌላ ሰው</h3>
+                        <p class="byline">ጸሃፊ: ምህረት ደበበ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ሌላ ሰው በዶ/ር ምህረት ደበበ የተጻፈ ረጅም ልብወለድ ሲሆን፣ ስለ ሰው ማንነት፣ ስለ ቤተሰብና ማኅበረሰብ እንዲሁም ስለ የውስጥ ስሜትና የአእምሮ ትግል ያተኩራል።
+                                ታሪኩ በሕክምና ሙያ የሚሠራ ዋና ገጸ ባሕርይ ቤተሰቡን ለመጠበቅ፣ የግል ሕልሙን ለመከተልና ከድሮ ፍቅሩ ጋር የተያያዙ ስሜቶችን ለመቋቋም በሚያደርገው ትግል ዙሪያ ይመላለሳል።
+                                የተለያዩ ገጸ ባሕርያት የግል ፍላጎታቸውን ሲከተሉ ፍላጎታቸው መጋጨቱ በታሪኩ ውስጥ ያልተጠበቁ ለውጦችን ይፈጥራል።
+                                መጽሐፉ የግለሰብ፣ የቤተሰብ፣ የማኅበረሰብና የሀገር ጉዳዮችን በማጣመር ሰዎች በሚያደርጉት ምርጫና በሚኖሩበት ማኅበራዊ አካባቢ መካከል ያለውን ትግል ያሳያል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 4 -->
+                <div class="book-card reveal" data-search="ኦሮማይ በዓሉ ግርማ">
+                    <div class="book-cover"><img src="Images/Oromay.png" alt="የኦሮማይ መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>ኦሮማይ</h3>
+                        <p class="byline">ጸሃፊ: በዓሉ ግርማ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ኦሮማይ በታዋቂው ኢትዮጵያዊ ደራሲ በዓሉ ግርማ የተጻፈ የፖለቲካና የታሪክ ልብወለድ ሲሆን፣ በኢትዮጵያና በኤርትራ መካከል በተካሄደው ጦርነት ዙሪያ ያጠነጥናል።
+                                መጽሐፉ በጦርነት ወቅት የሚፈጠረውን የፍቅር ታሪክ ብቻ ከመተረክ ይልቅ፣ ጦርነት በፖለቲካዊ ሥርዓቱና በሕዝብ ሕይወት ላይ የሚያሳድረውን ተጽዕኖ ያሳያል።
+                                ገጸ ባሕርያቱም እምነታቸውንና እሴቶቻቸውን እንደገና እንዲመረምሩ የሚያስገድዷቸውን ከባድ ውሳኔዎችና ምርጫዎች ይጋፈጣሉ።
+                                በታሪኩ ውስጥ የመንግሥት ውሳኔዎችን ይጠይቃሉ፣ በፖለቲካዊ፣ በወታደራዊና በርዕዮተ-ዓለም ግጭቶችም የሚመጡትን መዘዞች ይሸከማሉ።
+                                የገጸ ባሕርያቱ የውስጥ ስሜትና የስነ-ልቦና ትግል ደግሞ የታሪኩን አቅጣጫ የሚቀይሩ አስገራሚ ሁኔታዎችን ይፈጥራል።
+                                ኦሮማይ በተጨማሪ ስለ ሙስና፣ ፕሮፓጋንዳ፣ አርበኝነት፣ ሥልጣን እና የፖለቲካ ትግል ያተኩራል።
+                                የፖለቲካና የሥርዓት ትችቱ እንዲሁም የአርበኝነት ጭብጡ መጽሐፉን ከዘመናዊ የኢትዮጵያ ሥነ-ጽሑፍ አስፈላጊ ሥራዎች አንዱ ያደርገዋል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 5 -->
+                <div class="book-card reveal" data-search="አለመኖር ዳዊት ወንድማገኝ">
+                    <div class="book-cover"><img src="Images/Alemenor.png" alt="የአለመኖር መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>አለመኖር</h3>
+                        <p class="byline">ጸሃፊ: ዳዊት ወንድማገኝ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                አለመኖር በዶ/ር ዳዊት ወንድማገኝ የተጻፈ ልብወለድ ሲሆን፣ ስለ መኖር፣ ሞት፣ የሰው ሕይወት ትርጉምና ሰው ራሱን ስለሚጠይቃቸው ጥልቅ ጥያቄዎች ያተኩራል።
+                                ታሪኩ ከሕይወት የተለያዩ ዘርፎች ጋር በመገናኘት ፍቅርን፣ ጥላቻን፣ ቅናትን፣ ሥልጣንንና የሰውን ማንነት ይመረምራል።
+                                መጽሐፉ ከመወለድና ከመኖር ጀምሮ እስከ ሞትና አለመኖር ድረስ ያለውን የሰው ሕይወት በፍልስፍናዊ እይታ ይመለከታል።
+                                በመጨረሻም ሰው የሚኖረው ብቻ ሳይሆን፣ እንዴትና ለምን መኖር እንዳለበት እንዲያስብ ያነሳሳል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 6 -->
+                <div class="book-card reveal" data-search="ከአድማስ ባሻገር በዓሉ ግርማ">
+                    <div class="book-cover"><img src="Images/Keadmas.png" alt="የከአድማስ ባሻገር መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>ከአድማስ ባሻገር</h3>
+                        <p class="byline">ጸሃፊ: በዓሉ ግርማ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ከአድማስ ባሻገር በበዓሉ ግርማ የተጻፈ የዘመናዊ ኢትዮጵያዊ ልብወለድ ሲሆን፣ ዋና ገጸ ባሕርዩ አበራ በሕይወቱ ላይ አስፈላጊ ምርጫ የሚያደርግበትን ውስጣዊ ትግል ይተርካል።
+                                አበራ በአንድ በኩል በሥራው ቀጥሎ ቤተሰብና ንብረት እንዲያፈራ የሚገፋፋውን የቤተሰብ ግፊት ይጋፈጣል፤ በሌላ በኩል ግን የልቡን ጥሪ ተከትሎ ሥራውን ትቶ ሰዓሊ ለመሆን የሚገፋፉትን ሀይለማርያምና ሉሊትን ያገኛል።
+                                በዚህ የምርጫ እና የፍላጎት ግጭት ውስጥ አበራ ራሱ የሚፈልገውን ለመለየት ይቸገራል።
+                                መጽሐፉ ፍቅርን፣ ራስን መፈለግን፣ የማኅበረሰብ ግፊትንና የግል ምርጫን በማጣመር ሰው የራሱን ሕይወት ለመምራት ሲሞክር የሚያጋጥመውን ችግር ያሳያል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 7 -->
+                <div class="book-card reveal" data-search="አደፍርስ adefres adefris ዳኛቸው ወርቁ">
+                    <div class="book-cover"><img src="Images/Adefres.png" alt="የአደፍርስ መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>አደፍርስ</h3>
+                        <p class="byline">ጸሃፊ: ዳኛቸው ወርቁ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                አደፍርስ በደራሲ ዳኛቸው ወርቁ የተጻፈ ልብወለድ ነው። ዋናው ገጸ ባሕርይ አደፍርስ ብሔራዊ አገልግሎቱን በመምህርነት ለመፈጸም ወደ ገጠር የሚላክ የዩኒቨርሲቲ ተማሪ ነው።
+                                በዚያም በፍቅር እና በግጭት ውስጥ ይገባል፤ የቆዩ አስተሳሰቦችንም ይሞግታል። መጽሐፉ ከአብዮቱ በፊት የነበረውን የኢትዮጵያ ማኅበረሰብ በሰፊው ያሳያል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 8 -->
+                <div class="book-card reveal" data-search="ዴርቶጋዳ derto gada dertogada ይስማዕከ ወርቁ">
+                    <div class="book-cover"><img src="Images/Derotaga.jpg" alt="የዴርቶጋዳ መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>ዴርቶጋዳ</h3>
+                        <p class="byline">ጸሃፊ: ይስማዕከ ወርቁ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ዴርቶጋዳ ሳይንስን፣ ምስጢርን፣ ፍቅርንና የስለላ ዓለምን የሚያቀላቅል ልብወለድ ነው። ታሪኩ ዶክተር ሚራዥ የተባለ ገጸ ባሕርይ በሚያጋጥመው ያልተለመደ ሁኔታ ይጀምራል።
+                                ከዚያም ከኢትዮጵያውያን ሳይንቲስቶች፣ ከዓለም አቀፍ የስለላ ድርጅቶችና ከሚስጥራዊ ተልዕኮዎች ጋር ወደተያያዘ አስደናቂ ጉዞ ይገባል።
+                                መጽሐፉ በፈጠራዊ ታሪኩና በፍጥነት በሚሄደው የታሪክ አቀራረቡ ይለያል፤ የሳይንስ ልብወለድንና የኢትዮጵያን ታሪካዊ ሀሳቦች በልዩ መንገድ ያቀላቅላል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 9 -->
+                <div class="book-card reveal" data-search="ትኩሳት tikusat tekusat ስብሐት ገብረ እግዚአብሔር">
+                    <div class="book-cover"><img src="Images/Tekusat.jpg" alt="የትኩሳት መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>ትኩሳት</h3>
+                        <p class="byline">ጸሃፊ: ስብሐት ገብረ እግዚአብሔር</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ትኩሳት ደራሲው ስብሐት ለትምህርት ወደ ፈረንሳይ በሄደበት ወቅት ከጓደኞቹ ጋር በኤክስ-አን-ፕሮቨንስ ያሳለፈውን ሕይወት መሠረት ያደረገ ልብወለድ ነው።
+                                መጽሐፉ የተለያዩ ባህሎችን፣ የወጣቶችን ሕይወትና ከተለመደው የማኅበረሰብ ሥርዓት ውጭ የሚታዩ ልምዶችን በደራሲው ልዩ የአጻጻፍ ስልት ያቀርባል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 10 -->
+                <div class="book-card reveal" data-search="አልወለድም aleweledem alweledim አቤ ጉበኛ">
+                    <div class="book-cover"><img src="Images/Aleweledem.jpg" alt="የአልወለድም መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>አልወለድም</h3>
+                        <p class="byline">ጸሃፊ: አቤ ጉበኛ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                አልወለድም የሰው ልጅ በነፃነት እጦት፣ በድህነትና በማኅበራዊ ኢፍትሐዊነት ውስጥ መኖሩን የሚተች ልብወለድ ነው። ታሪኩ ገና በእናቱ ማሕፀን ውስጥ ያለ ሕፃን ወደ ዓለም መምጣትን ይቃወማል፤ ምክንያቱም የሚወለድበት ዓለም በመከራና በኢፍትሐዊነት የተሞላ ነው።
+                                መጽሐፉ አንባቢውን ስለ ነፃነት፣ ስለ ማኅበራዊ ፍትሕና ስለ ሰው ልጅ የመኖር መብት እንዲያስብ ይጋብዛል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 11 -->
+                <div class="book-card reveal" data-search="ማህሌት ማሕሌት mahlet አዳም ረታ">
+                    <div class="book-cover"><img src="Images/Mahlet.png" alt="የማህሌት መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">አጫጭር ልቦለዶች</span>
+                        <h3>ማህሌት</h3>
+                        <p class="byline">ጸሃፊ: አዳም ረታ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ይህ 12 አጫጭር ልብወለዶችን የያዘ የታሪክ ስብስብ ነው። ከእነዚህ መካከል «ኤልዛቤል» በሚለው ታሪክ ሶስት ገጸ ባሕርያት የተለያዩ አመለካከቶችን በመተራረክ የአንድን ሁኔታ ምስል ይገነባሉ።
+                                የስብስቡ ታሪኮች ብቸኝነትን፣ የሰው ማንነትንና የሥነ ልቦና ትግልን ይዳስሳሉ።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 12 -->
+                <div class="book-card reveal" data-search="አለንጋና ምስር alengana misir alenga ina mser አዳም ረታ">
+                    <div class="book-cover"><img src="Images/Alenga_Ina_Mser.jpg" alt="የአለንጋና ምስር መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">አጫጭር ልቦለዶች</span>
+                        <h3>አለንጋና ምስር</h3>
+                        <p class="byline">ጸሃፊ: አዳም ረታ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ይህ 17 አጫጭር ልብወለዶችን የያዘ ስብስብ ሲሆን፣ በአዲስ አበባና በሆላንድ በነበረው የደራሲው የሕይወት ዘመን የተጻፉ ታሪኮችን ያካትታል። የተለያዩ ሰዎችን፣ የሕይወት ሁኔታዎችንና የሰውን ውስጣዊ ስሜት በአጫጭር ታሪኮች ያቀርባል።
+                                በአንድ ረጅም ታሪክ ውስጥ ሳይቆዩ የተለያዩ የሥነ ጽሑፍ ዓይነቶችን ለመቃኘት ለሚፈልጉ አንባቢዎች ጥሩ ምርጫ ነው።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 13 -->
+                <div class="book-card reveal" data-search="ግራጫ ቃጭሎች gracha qachiloch geracha kacheloch አዳም ረታ">
+                    <div class="book-cover"><img src="Images/Geracha_Kacheloch.jpg" alt="የግራጫ ቃጭሎች መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>ግራጫ ቃጭሎች</h3>
+                        <p class="byline">ጸሃፊ: አዳም ረታ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ግራጫ ቃጭሎች የደራሲው አዳም ረታ የመጀመሪያ ረጅም ልብወለድ ሥራ ነው። ታሪኩ መዝገቡ ዱባለ የተባለውን ዋና ገጸ ባሕርይ ሕይወት ይከተላል።
+                                መጽሐፉ በትውስታ፣ በሰው ማንነትና በግንኙነት ጥያቄዎች ዙሪያ አንባቢውን እንዲያሰላስል ያደርጋል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 14 -->
+                <div class="book-card reveal" data-search="ወሪሳ werisa ዓለማየሁ ገላጋይ">
+                    <div class="book-cover"><img src="Images/Werisa.jpg" alt="የወሪሳ መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">ልቦለድ</span>
+                        <h3>ወሪሳ</h3>
+                        <p class="byline">ጸሃፊ: ዓለማየሁ ገላጋይ</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ወሪሳ በአስቂኝ አቀራረቡ የሚታወቅ ልብወለድ ሲሆን፣ ታሪኩ ከአርሲ ነገሌ ወደ አዲስ አበባ በሥራ ምክንያት የመጣን አንድ የአማርኛ መምህር ሕይወት ይከተላል።
+                                በወሪሳና በአጎራባች ሰፈር ውስጥ የሚያጋጥሙት የጎረቤት ግንኙነቶች፣ ግጭቶች፣ ፍቅርና የዕለት ተዕለት የኑሮ ችግሮች የታሪኩ መሠረት ናቸው።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Book 15 -->
+                <div class="book-card reveal" data-search="ከዕለታት ግማሽ ቀን keeletat gimash qen keletat gmash ken አሌክስ አብርሃም">
+                    <div class="book-cover"><img src="Images/Keletat_Gmash_Ken.jpg" alt="የከዕለታት ግማሽ ቀን መጽሃፍ ሽፋን" loading="lazy"></div>
+                    <div class="book-body">
+                        <span class="badge">አጫጭር ልቦለዶች</span>
+                        <h3>ከዕለታት ግማሽ ቀን</h3>
+                        <p class="byline">ጸሃፊ: አሌክስ አብርሃም</p>
+                        <details>
+                            <summary>ገለጻ</summary>
+                            <p>
+                                ከዕለታት ግማሽ ቀን 12 አጫጭር ልብወለዶችን የያዘ ዘመናዊ የአማርኛ ሥነ ጽሑፍ ስብስብ ነው። በተለያዩ ታሪኮቹ የሰውን ሕይወት፣ ማኅበራዊ ግንኙነትና የሰው ልጅ የሚያጋጥሙትን የሕይወት ሁኔታዎች ያቀርባል።
+                                አንድ ረጅም ታሪክ ከመከታተል ይልቅ በተለያዩ ታሪኮች ውስጥ መጓዝ ለሚወዱ አንባቢዎች ይስማማል።
+                            </p>
+                        </details>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="no-results" id="no-results">የፈለጉት መጽሃፍ አልተገኘም። እባክዎ ሌላ ስም ይሞክሩ።</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p class="foot-tagline">ሀገርኛ መጽሃፍት በሃገርዎ ቋንቋ</p>
+        <p><small>©2026 Hewzo. All rights reserved.</small></p>
+    </footer>
+
+    <!-- Lucky draw modal -->
+    <div class="lucky-backdrop" id="lucky-backdrop">
+        <div class="lucky-modal">
+            <button class="lucky-close" id="lucky-close" aria-label="ዝጋ">✕</button>
+            <p class="lucky-eyebrow">🍀 እድለኛ ምረጫ</p>
+            <div class="lucky-cover-wrap" id="lucky-cover-wrap">
+                <img id="lucky-cover-img" src="Images/sememen.png" alt="">
+            </div>
+            <p class="lucky-title" id="lucky-title">እየመረጠ ነው...</p>
+            <p class="lucky-author" id="lucky-author"></p>
+            <div class="lucky-actions">
+                <button class="btn" id="lucky-go">ወደ መጽሃፉ ሂድ</button>
+                <button class="btn btn-outline" id="lucky-again">🔁 እንደገና ሞክር</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

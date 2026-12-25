@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="am">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hewzo is a platform for discovering free Amharic book summaries.">
+    <meta name="author" content="Hewzo">
+    <title>Hewzo - Amharic Book Summaries</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+
+<body>
+
+    <header>
+        <a class="brand" href="index.html">
+            <h1>ሄውዞ</h1>
+            <span>Hewzo</span>
+        </a>
+        <button class="nav-toggle" aria-label="ማውጫ ክፈት">☰</button>
+        <nav>
+            <a href="index.html" class="active">ቤት</a>
+            <a href="books.html">መጽሃፍት</a>
+            <a href="about.html">ስለ እኛ</a>
+        </nav>
+    </header>
+
+    <div class="tibeb tibeb--thick"></div>
+
+    <main>
+
+        <section class="card hero">
+            <p class="hero-eyebrow">ሀገርኛ መጽሃፍት • በሃገርዎ ቋንቋ</p>
+            <h2>
+                እንኳን በደህና ወደ ሄውዞ መጡ!
+                <small>WELCOME TO HEWZO!</small>
+            </h2>
+            <p class="hero-tagline">ሀገርኛ መጽሃፍት በሃገርዎ ቋንቋ</p>
+            <div class="hero-buttons">
+                <a class="btn" href="books.html">መጽሃፍትን ያስሱ</a>
+                <a class="btn btn-outline" href="about.html">ስለ እኛ ይወቁ</a>
+                <a class="btn btn-outline" href="books.html?lucky=1">🍀 እድለኛ ምረጥልኝ</a>
+            </div>
+        </section>
+
+        <section class="card reveal">
+            <h3 style="font-family: var(--serif); color: var(--maroon); margin-bottom: 16px; font-size: 22px;">ተወዳጅ መጽሃፍት</h3>
+            <div class="featured-strip">
+                <a class="featured-item" href="books.html?q=ሰመመን">
+                    <img src="Images/sememen.png" alt="ሰመመን" loading="lazy">
+                    <span class="featured-label">ሰመመን</span>
+                </a>
+                <a class="featured-item" href="books.html?q=ፍቅር">
+                    <img src="Images/Fiker eske Mekabir.png" alt="ፍቅር እስከ መቃብር" loading="lazy">
+                    <span class="featured-label">ፍቅር እስከ መቃብር</span>
+                </a>
+                <a class="featured-item" href="books.html?q=ኦሮማይ">
+                    <img src="Images/Oromay.png" alt="ኦሮማይ" loading="lazy">
+                    <span class="featured-label">ኦሮማይ</span>
+                </a>
+                <a class="featured-item" href="books.html?q=አደፍርስ">
+                    <img src="Images/Adefres.png" alt="አደፍርስ" loading="lazy">
+                    <span class="featured-label">አደፍርስ</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="card intro reveal">
+            <h3>ከአቦጊዳ ጀርባ የመጽሃፍት ምንነት</h3>
+            <p>ሀገርኛ መጽሃፍትን ከመግዛቶ በፊት ምንነቱን የሚያውቁበት ቦታ ለማግኘት ተቸግረዋል?</p>
+            <p>እንግዲያውስ ሄውዞን በመምረጥ ትክክለኛ ውሳኔ ወስነዋል።</p>
+
+            <div class="features">
+                <div class="feature">
+                    
+                    <h4>ትክክለኛ ገለጻ</h4>
+                    <p>የእያንዳንዱን መጽሃፍ ዋና ሃሳብ በአጭሩ ያግኙ።</p>
+                </div>
+                <div class="feature">
+                    
+                    <h4>ስለ ደራሲያን</h4>
+                    <p>መጽሃፍቱን የጻፉትን ደራሲያን ይተዋወቁ።</p>
+                </div>
+                <div class="feature">
+                    
+                    <h4>ዘና ያለ ንባብ</h4>
+                    <p>ቡናዎን እየጠጡ በእርጋታ ያንብቡ።</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card search-box reveal">
+            <h2>የመጽሃፍትን ገለጻ ይፈልጉ</h2>
+            <form id="home-search-form">
+                <div class="search-row">
+                    <input
+                        type="text"
+                        id="home-search-input"
+                        placeholder="መጽሃፍትን ይፈልጉ..."
+                        aria-label="መጽሃፍትን ይፈልጉ"
+                    >
+                    <button type="submit" class="btn">ምረጥ</button>
+                </div>
+            </form>
+            <p class="search-meta">ለምሳሌ የመጽሃፍ ወይም የደራሲ ስም ይጻፉ።</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p class="foot-tagline">ሀገርኛ መጽሃፍት በሃገርዎ ቋንቋ</p>
+        <p><small>©2026 Hewzo. All rights reserved.</small></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
